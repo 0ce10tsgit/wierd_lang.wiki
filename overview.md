@@ -2,11 +2,14 @@ Hi Im the idiot who wrote wierd_land!
 Wierd lang is a lang with many outlandish features and overcomplicated ways to do simple things
 For instance anything can be a variable:
 say I want to print 'hai'
-well lets do it in a terribly overcomplicated way:
+well lets do it in a terribly overcomplicated way
 
-  var ahhh print
-  var toprint hai
-  $print $toprint
+ var toprint hai
+
+ var ahhh print
+
+ $ahhh $toprint
+
 
 The py file will see the $ (see types page) as a variable replacement and replace them with there values given
 no that its set it will run the command with everything evaluated
